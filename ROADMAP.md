@@ -9,6 +9,7 @@
 | 4 | FIM (inside Wazuh) | File Integrity Monitoring on WEB01 (web root, /etc), DC01 (SYSVOL), tested with the web shell from attack 6.x | planned |
 | 5 | EDR/XDR discussion + lab | Wazuh active response and Sysmon on Windows; compare with real EDR/XDR products (concepts: endpoint telemetry vs network vs identity correlation) | planned |
 | 6 | DLP | Detect/block sensitive data leaving (payroll.txt on SRV01 as the bait): egress inspection, Wazuh rules, a small open-source DLP or proxy-based content rules | planned |
+| 7 | Frameworks review (last part): CIS Controls v8, NIST CSF 2.0, MITRE ATT&CK | CIS and NIST CSF: table of control, what we built, evidence, gap. MITRE ATT&CK: built from the technique IDs tagged in every attack note along the project; all techniques tested, which tool detected each one (pfSense, Suricata, Nginx, Wazuh), and the blind spots | planned (last) |
 
 ## Constraints
 - Host has 15 GB RAM and little disk: run only the VMs a lab needs, snapshot before each lab.
